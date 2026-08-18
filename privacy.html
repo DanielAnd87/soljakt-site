@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integritetspolicy — Soljakt</title>
+<meta name="description" content="Integritetspolicy för väderappen Soljakt. Dina platser, resor och inställningar lagras på din enhet — inga konton, ingen spårning, inga annonser.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+  <header class="site">
+    <a class="crest" href="./">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#181C3A"/><stop offset="0.6" stop-color="#3A2E4E"/><stop offset="1" stop-color="#C05A38"/>
+          </linearGradient>
+          <clipPath id="r"><rect width="40" height="40" rx="10"/></clipPath>
+        </defs>
+        <g clip-path="url(#r)">
+          <rect width="40" height="40" fill="url(#g)"/>
+          <circle cx="20" cy="25" r="12.6" fill="none" stroke="#FFB447" stroke-width="0.7" opacity="0.3"/>
+          <circle cx="20" cy="25" r="9" fill="none" stroke="#FFB447" stroke-width="0.9" opacity="0.55"/>
+          <circle cx="20" cy="25" r="5.2" fill="#FFB447"/>
+          <path d="M0 31 C 10 28, 16 30.5, 22 29.5 C 30 28.2, 36 30, 40 29.5 L 40 40 L 0 40 Z" fill="#0D1126"/>
+        </g>
+      </svg>
+      <span class="crest-name">Soljakt</span>
+    </a>
+    <nav class="site">
+      <a href="privacy.html" aria-current="page">Integritet</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <header class="doc-head">
+      <span class="caps">Integritet</span>
+      <h1>Integritetspolicy</h1>
+      <p class="meta">Gäller appen Soljakt för iPhone · Senast uppdaterad 17 augusti 2026 · <a href="#english">English version below</a></p>
+    </header>
+
+    <div class="note">Kort version: dina sparade platser, resor och inställningar lagras på din enhet. Soljakt har inga konton, ingen analys- eller annonsspårning, och säljer eller delar aldrig dina uppgifter.</div>
+
+    <h2>Vilka uppgifter appen hanterar</h2>
+    <p>Soljakt är byggd för att fungera utan att samla in personuppgifter. Det appen hanterar är:</p>
+    <ul>
+      <li><strong>Platser, resor och inställningar</strong> — sparade favoritplatser, importerade evenemang, planerade utflykter och dina val av profiler och körtid lagras lokalt på din enhet. Ingenting skickas till oss.</li>
+      <li><strong>Plats</strong> — används medan appen är öppen för att hämta vädret där du är och skanna platser inom den körtid du väljer. Din position skickas som koordinater till vädertjänsten (se nedan), sparas inte hos oss och kopplas aldrig till någon identitet.</li>
+    </ul>
+
+    <h2>Tjänster appen kontaktar</h2>
+    <p>För väder, platser och kartor gör appen förfrågningar till följande tjänster:</p>
+    <ul>
+      <li><strong>Open-Meteo</strong> (open-meteo.com) — hämtar väderprognoser för koordinater i det område appen skannar. Anonymt, utan nyckel eller konto.</li>
+      <li><strong>OpenStreetMap Overpass API</strong> (overpass-api.de) — hämtar badplatser, naturreservat, vindskydd och utsiktspunkter för området. Anonymt.</li>
+      <li><strong>Apple Maps</strong> — kartor, restider, platssökning och geokodning sker via Apples karttjänster och behandlas enligt Apples integritetspolicy.</li>
+      <li><strong>Anthropic</strong> (api.anthropic.com) — valfritt: bara om du själv lägger in en egen API-nyckel under Inställningar. Då skickas en textbeskrivning av plats, datum, väder och dina sparade platser för att generera dagstips. Nyckeln lagras i enhetens nyckelring (Keychain) och lämnar aldrig din enhet annat än till Anthropic. Utan nyckel skickas ingenting.</li>
+      <li><strong>Meta AI</strong> (meta.ai) — valfritt och manuellt: när du använder evenemangsimporten öppnar appen meta.ai i din webbläsare med en färdig frågetext, och du klistrar själv tillbaka svaret. Appen skickar ingenting till Meta i bakgrunden; det du gör på meta.ai styrs av Metas egna villkor.</li>
+    </ul>
+    <p>Förfrågningarna innehåller endast koordinater, platsnamn eller väderbeskrivningar — aldrig ditt namn eller något annat som identifierar dig. Respektive tjänst behandlar förfrågningar enligt sin egen integritetspolicy.</p>
+
+    <h2>Vad appen inte gör</h2>
+    <ul>
+      <li>Inga användarkonton och inga inloggningar.</li>
+      <li>Ingen analys-, statistik- eller annonsspårning från tredje part.</li>
+      <li>Ingen försäljning eller delning av personuppgifter.</li>
+      <li>Ingen profilering och ingen marknadsföring.</li>
+    </ul>
+
+    <h2>Dina uppgifter, din kontroll</h2>
+    <p>Eftersom allt lagras lokalt raderar du dina uppgifter genom att radera appens data eller avinstallera appen. Det finns ingen kopia hos oss att begära ut eller radera.</p>
+
+    <h2>Barn</h2>
+    <p>Soljakt riktar sig inte specifikt till barn och samlar inte in personuppgifter från någon, oavsett ålder.</p>
+
+    <h2>Ändringar</h2>
+    <p>Om policyn ändras uppdateras denna sida och datumet ovan. Väsentliga förändringar nämns i appens versionshistorik.</p>
+
+    <h2>Kontakt</h2>
+    <p>Frågor om integritet? Skriv till <a href="mailto:daniels.brevbox@gmail.com">daniels.brevbox@gmail.com</a>.</p>
+
+    <div class="lang-divider" id="english">English version</div>
+
+    <h2>Privacy Policy</h2>
+    <p>Applies to the Soljakt app for iPhone · Last updated 17 August 2026</p>
+    <div class="note">Short version: your saved places, trips and settings are stored on your device. Soljakt has no accounts, no analytics or ad tracking, and never sells or shares your data.</div>
+
+    <h3>What the app handles</h3>
+    <ul>
+      <li><strong>Places, trips and settings</strong> — saved favourite places, imported events, planned outings and your choices of profiles and travel time are stored locally on your device. Nothing is sent to us.</li>
+      <li><strong>Location</strong> — used while the app is open to fetch the weather where you are and scan places within the travel time you choose. Your position is sent as coordinates to the weather service (see below), is never stored by us and is never linked to any identity.</li>
+    </ul>
+
+    <h3>Services the app contacts</h3>
+    <ul>
+      <li><strong>Open-Meteo</strong> (open-meteo.com) — weather forecasts for coordinates in the area the app scans. Anonymous, no key or account.</li>
+      <li><strong>OpenStreetMap Overpass API</strong> (overpass-api.de) — swimming spots, nature reserves, shelters and viewpoints for the area. Anonymous.</li>
+      <li><strong>Apple Maps</strong> — maps, travel times, place search and geocoding go through Apple's services and are handled under Apple's privacy policy.</li>
+      <li><strong>Anthropic</strong> (api.anthropic.com) — optional: only if you enter your own API key in Settings. The app then sends a text description of place, date, weather and your saved places to generate day tips. The key is stored in the device Keychain. Without a key, nothing is sent.</li>
+      <li><strong>Meta AI</strong> (meta.ai) — optional and manual: the event import opens meta.ai in your browser with a pre-written question, and you paste the answer back yourself. The app sends nothing to Meta in the background; what you do on meta.ai is governed by Meta's own terms.</li>
+    </ul>
+    <p>Requests contain only coordinates, place names or weather descriptions — never your name or anything else that identifies you.</p>
+
+    <h3>What the app does not do</h3>
+    <ul>
+      <li>No user accounts, no sign-ins.</li>
+      <li>No third-party analytics or advertising trackers.</li>
+      <li>No selling or sharing of personal data.</li>
+      <li>No profiling, no marketing.</li>
+    </ul>
+
+    <h3>Your data, your control</h3>
+    <p>Because everything is stored locally, you delete your data by deleting the app's data or uninstalling the app. There is no copy held by us to request or erase.</p>
+
+    <h3>Children</h3>
+    <p>Soljakt is not directed at children and collects personal data from no one, regardless of age.</p>
+
+    <h3>Contact</h3>
+    <p>Questions about privacy? Write to <a href="mailto:daniels.brevbox@gmail.com">daniels.brevbox@gmail.com</a>.</p>
+  </main>
+
+  <footer class="site">
+    <span>© 2026 Soljakt</span>
+    <nav>
+      <a href="privacy.html">Integritetspolicy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </footer>
+</div>
+
+</body>
+</html>

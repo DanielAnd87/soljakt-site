@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Soljakt</title>
+<meta name="description" content="Support och kontakt för väderappen Soljakt — vanliga frågor och hur du når oss.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+  <header class="site">
+    <a class="crest" href="./">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#181C3A"/><stop offset="0.6" stop-color="#3A2E4E"/><stop offset="1" stop-color="#C05A38"/>
+          </linearGradient>
+          <clipPath id="r"><rect width="40" height="40" rx="10"/></clipPath>
+        </defs>
+        <g clip-path="url(#r)">
+          <rect width="40" height="40" fill="url(#g)"/>
+          <circle cx="20" cy="25" r="12.6" fill="none" stroke="#FFB447" stroke-width="0.7" opacity="0.3"/>
+          <circle cx="20" cy="25" r="9" fill="none" stroke="#FFB447" stroke-width="0.9" opacity="0.55"/>
+          <circle cx="20" cy="25" r="5.2" fill="#FFB447"/>
+          <path d="M0 31 C 10 28, 16 30.5, 22 29.5 C 30 28.2, 36 30, 40 29.5 L 40 40 L 0 40 Z" fill="#0D1126"/>
+        </g>
+      </svg>
+      <span class="crest-name">Soljakt</span>
+    </a>
+    <nav class="site">
+      <a href="privacy.html">Integritet</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </header>
+
+  <main class="doc">
+    <header class="doc-head">
+      <span class="caps">Support</span>
+      <h1>Hur kan vi hjälpa till?</h1>
+      <p class="meta">Snabbast svar får du via mejl: <a href="mailto:daniels.brevbox@gmail.com">daniels.brevbox@gmail.com</a></p>
+    </header>
+
+    <h2>Vanliga frågor</h2>
+
+    <h3>Varför frågar appen efter min plats?</h3>
+    <p>Soljakt använder din plats medan appen är öppen för att hämta vädret där du är och skanna platser inom den körtid du väljer. Positionen skickas bara som koordinater till vädertjänsten och sparas aldrig hos oss — läs mer i <a href="privacy.html">integritetspolicyn</a>.</p>
+
+    <h3>Vad betyder betygen?</h3>
+    <p>Varje plats betygsätts mot åtta aktivitetsprofiler — Sol &amp; bad, Utflykt, Vandring, Paddling &amp; båt, Vind &amp; vågor, Snö &amp; skidor, Inomhus och Utsikt &amp; foto. Samma prognos kan alltså vara en tvåa för stranden och en nia för surfingen. Inomhus räknas omvänt och stiger när vädret faller, och vinterprofilen visas bara när det faktiskt kan bli kallt.</p>
+
+    <h3>Hur funkar kartan och restiden?</h3>
+    <p>Kartan ritar hur långt du når på din valda körtid — mätt längs verkliga vägar, inte fågelvägen. Därför bulnar området ut längs motorvägen och nyper ihop på långsamma landsvägar, och åt havet tar det slut vid kajen.</p>
+
+    <h3>Hur importerar jag evenemang?</h3>
+    <p>Öppna importen och fyll i ort, period och vad du är sugen på. Appen bygger en färdig fråga till Meta AI och öppnar den i webbläsaren — kopiera svaret (ett JSON-kodblock) och klistra tillbaka det i appen. Kandidaterna visas för granskning innan något sparas.</p>
+
+    <h3>Vad krävs för AI-tipsen?</h3>
+    <p>Dagstipsen använder Anthropics Claude med en API-nyckel du själv skaffar och lägger in under <em>Inställningar</em>. Nyckeln sparas säkert i enhetens nyckelring och utan nyckel skickas ingenting — appens kärnfunktioner fungerar utmärkt utan.</p>
+
+    <h3>Var finns mina platser och resor sparade?</h3>
+    <p>Lokalt på din enhet. Sparade platser, importerade evenemang och planerade utflykter lämnar aldrig telefonen, och raderar du appen försvinner de med den.</p>
+
+    <h3>Jag hittade en bugg i betan — hur rapporterar jag den?</h3>
+    <p>Tack! Skicka gärna feedback direkt från TestFlight (ta en skärmbild i appen så erbjuder TestFlight att skicka den), eller mejla oss med en kort beskrivning av vad som hände och i vilken vy det inträffade.</p>
+
+    <h2>Kontakt</h2>
+    <p>Mejla <a href="mailto:daniels.brevbox@gmail.com">daniels.brevbox@gmail.com</a> så återkommer vi så snart vi kan — oftast inom ett par dagar.</p>
+    <p>Undrar du hur appen hanterar dina uppgifter? Läs <a href="privacy.html">integritetspolicyn</a>.</p>
+  </main>
+
+  <footer class="site">
+    <span>© 2026 Soljakt</span>
+    <nav>
+      <a href="privacy.html">Integritetspolicy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </footer>
+</div>
+
+</body>
+</html>

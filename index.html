@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soljakt — vad är dagen bra för, och var?</title>
+<meta name="description" content="Soljakt är en väderapp för iPhone som skannar platser inom din valda körtid, betygsätter prognosen mot åtta sorters dag — sol &amp; bad, vandring, paddling, vind &amp; vågor med flera — och visar var i trakten dagen blir bäst.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+  <header class="site">
+    <a class="crest" href="./">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#181C3A"/><stop offset="0.6" stop-color="#3A2E4E"/><stop offset="1" stop-color="#C05A38"/>
+          </linearGradient>
+          <clipPath id="r"><rect width="40" height="40" rx="10"/></clipPath>
+        </defs>
+        <g clip-path="url(#r)">
+          <rect width="40" height="40" fill="url(#g)"/>
+          <circle cx="20" cy="25" r="12.6" fill="none" stroke="#FFB447" stroke-width="0.7" opacity="0.3"/>
+          <circle cx="20" cy="25" r="9" fill="none" stroke="#FFB447" stroke-width="0.9" opacity="0.55"/>
+          <circle cx="20" cy="25" r="5.2" fill="#FFB447"/>
+          <path d="M0 31 C 10 28, 16 30.5, 22 29.5 C 30 28.2, 36 30, 40 29.5 L 40 40 L 0 40 Z" fill="#0D1126"/>
+        </g>
+      </svg>
+      <span class="crest-name">Soljakt</span>
+    </a>
+    <nav class="site">
+      <a href="privacy.html">Integritet</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="caps reveal">Väderjakt för iPhone</span>
+    <h1 class="reveal">Vad är dagen bra för?<br><span class="flourish">Soljakt visar var.</span></h1>
+    <p class="lede reveal">Soljakt tar reda på var du är, skannar platser inom den körtid du väljer och betygsätter vädret — men inte mot en enda idé om "fint väder". En kitesurfare vill ha den vind en picknick avskyr, och ett museum är som bäst när det ösregnar. Appen rankar åtta sorters dag mot prognosen och pekar ut var i trakten den blir bäst.</p>
+    <div class="hero-rule reveal"></div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <span class="no">01</span>
+      <h2>Tre idéer bakom appen</h2>
+    </div>
+    <div class="features">
+      <article class="feature">
+        <span class="pin"></span>
+        <span class="caps">Profiler</span>
+        <h3>Åtta sorters dag</h3>
+        <p>Sol &amp; bad, utflykt, vandring, paddling &amp; båt, vind &amp; vågor, snö &amp; skidor, inomhus och utsikt &amp; foto. Varje profil har egen idealtemperatur och egen syn på vind — och inomhusdagen stiger i betyg när allt annat faller isär.</p>
+      </article>
+      <article class="feature">
+        <span class="pin"></span>
+        <span class="caps">Områden</span>
+        <h3>Bohuslän eller Halland?</h3>
+        <p>Träffarna grupperas per kommun, för det är så man faktiskt planerar en dag — inte som en platt lista med byar. Varje område visar snittbetyg, närmaste restid och vad trakten är bra för just idag.</p>
+      </article>
+      <article class="feature">
+        <span class="pin"></span>
+        <span class="caps">Kartan</span>
+        <h3>Restid, inte avstånd</h3>
+        <p>Kartan ritar hur långt du faktiskt når på din valda körtid — längs verkliga vägar. Området bulnar ut längs motorvägen och nyper ihop på långsamma landsvägar.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="band">
+      <span class="caps">Betygen</span>
+      <h2>En prognos. Åtta svar.</h2>
+      <p>Samma dag kan vara en tvåa för stranden och en nia för surfingen. Soljakt läser prognosen en gång per profil och låter den bästa dagen vinna. <strong>Allt lagras på din enhet.</strong></p>
+      <div class="grades" aria-label="Exempel på profilbetyg">
+        <span class="grade-chip best">Vind &amp; vågor <strong>9,1</strong></span>
+        <span class="grade-chip">Vandring <strong>7,8</strong></span>
+        <span class="grade-chip">Utsikt &amp; foto <strong>7,2</strong></span>
+        <span class="grade-chip">Sol &amp; bad <strong>4,6</strong></span>
+        <span class="grade-chip">Inomhus <strong>3,4</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="duo">
+      <div>
+        <div class="section-head">
+          <span class="no">02</span>
+          <h2>Evenemang som inget API har</h2>
+        </div>
+        <p>Loppisar, skördefester och spelningar finns inte i något öppet API. Soljakt bygger en färdig fråga till Meta AI utifrån ort, period och vad du är sugen på — du klistrar tillbaka svaret, appen tolkar det och visar kandidaterna för granskning innan något sparas.</p>
+      </div>
+      <div>
+        <span class="quote-chip">Ort: Falkenberg med omnejd</span>
+        <span class="quote-chip">Period: nu i helgen</span>
+        <span class="quote-chip">Sugen på: marknader &amp; musik</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <span class="caps">Betatestning</span>
+    <h2>Var med och jaga solen</h2>
+    <p>Soljakt betatestas just nu via TestFlight. Vill du vara med och forma appen? Hör av dig så får du en inbjudan när nästa plats öppnar.</p>
+    <a class="btn" href="mailto:daniels.brevbox@gmail.com?subject=Soljakt%20TestFlight">Jag vill testa</a>
+  </section>
+
+  <footer class="site">
+    <span>© 2026 Soljakt</span>
+    <nav>
+      <a href="privacy.html">Integritetspolicy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </footer>
+</div>
+
+</body>
+</html>
