@@ -24,16 +24,24 @@
 html { scroll-behavior: smooth; }
 
 body {
-  background:
-    radial-gradient(90% 60% at 50% -10%, rgba(111, 189, 246, 0.10), transparent 60%),
-    radial-gradient(70% 50% at 50% 115%, rgba(245, 122, 82, 0.14), transparent 55%),
-    var(--deep);
-  background-attachment: fixed;
+  background: var(--deep);
   color: var(--ink);
   font-family: var(--sans);
   font-size: 17px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Himmelssken — fast bakom innehållet (background-attachment: fixed är trasigt i mobil Safari) */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(90% 60% at 50% -10%, rgba(111, 189, 246, 0.10), transparent 60%),
+    radial-gradient(70% 50% at 50% 115%, rgba(245, 122, 82, 0.14), transparent 55%);
 }
 
 /* Kornighet — nattluft */
